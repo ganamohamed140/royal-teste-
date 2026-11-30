@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Royal Taste - Burger Restaurant</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+ <header>
+    <nav class="navbar">
+        <a href="#" class="logo">ROYAL TASTE</a>
+
+        <div class="nav-links" id="navLinks">
+            <a href="#menu">MENU</a>
+            <a href="#reviews">TESTIMONIAL</a>
+            <a href="#services">SERVICES</a>
+            <a href="#about">ABOUT</a>
+            <a href="#contact">CONTACT</a>
+        </div>
+
+        <a href="#reservation" class="order-btn">ORDER NOW</a>
+
+        <i class="fas fa-bars menu-icon" id="menuIcon"></i>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+
+    <h1>
+        CRAFTED<br>
+        BURGERS<br>
+        WITH PREMIUM<br>
+        TASTE
+    </h1>
+
+    <img class="hero-burger" src="./images/im.jpg">
+   
+   
+
+    <div class="hero-bottom"></div>
+</section>
+
+<div class="marquee">
+    <div>
+        ✳️ 20% OFF ON YOUR FIRST VISIT
+        ✳️ ROYAL TASTE
+        ✳️ ONE BITE ADDICTED
+        ✳️ BURGERS
+        ✳️ TASTY
+        ✳️ SUPER JUICY
+        ✳️ FRESH FOOD
+    </div>
+</div>
+
+<section class="signature" id="menu">
+
+    <h2>OUR SIGNATURE<br>BURGERS</h2>
+
+    <p class="section-text">
+        Discover our most-loved burgers, crafted with premium ingredients
+        and bold flavors that keep customers coming back for more.
+    </p>
+
+    <div class="burger-container">
+
+        <div class="burger-card">
+            <img src="./images/gana2.jpeg" alt="">
+            <h3>CHEESE LAVA BEAST</h3>
+        </div>
+
+        <div class="burger-card">
+        <img src="./images/gana3.jpeg">
+            <h3>ULTIMATE DRIP STACK</h3>
+        </div>
+
+        <div class="burger-card">
+            <img src="./images/gana4.jpeg">
+
+            <h3>SMOKY BLACK BUN</h3>
+        </div>
+
+    </div>
+
+    <a href="#reservation" class="small-btn">GET YOUR BURGER</a>
+
+</section>
+<section class="about" id="about">
+
+    <div class="about-content">
+
+        <div class="about-image">
+            <img src="./images/gana5.jpeg" alt="Burger">
+        </div>
+
+        <div class="about-info">
+
+            <h2>WHY PEOPLE LOVE<br>OUR BURGERS</h2>
+
+            <p>
+                We don't just make burgers — we craft unforgettable
+                flavor experiences using premium ingredients,
+                bold recipes, and perfectly grilled patties.
+            </p>
+
+            <div class="feature">
+                <i class="fas fa-burger"></i>
+                <div>
+                    <h3>FRESH AND PREMIUM</h3>
+                    <p>We carefully select fresh, high-quality ingredients every day.</p>
+                </div>
+            </div>
+
+            <div class="feature">
+                <i class="fas fa-grip"></i>
+                <div>
+     <h3>PERFECTLY GRILLED EVERY TIME</h3>
+                    <p>Each burger is grilled to perfection to create a delicious smoky aroma.</p>
+                </div>
+            </div>
+
+            <div class="feature">
+                <i class="fas fa-bolt"></i>
+                <div>
+                    <h3>FAST & FRIENDLY SERVICE</h3>
+                    <p>Enjoy quick preparation without compromising quality.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</section>
+
+<section class="menu-preview" id="services">
+
+    <h2>MENU PREVIEW</h2>
+
+    <p class="section-text">
+        Discover our favorite meals and delicious drinks.
+    </p>
+
+    <div class="menu-container">
+
+        <div class="menu-card">
+            <img src="./images/gana6.jpeg" alt="Fries">
+            <h3>FRIES & SIDES</h3>
+        </div>
+
+        <div class="menu-card">
+            <img src="./images/gana7.jpeg" alt="Burger">
+            <h3>BURGER</h3>
+        </div>
+
+        <div class="menu-card">
+            <img src="./images/gana8.jpeg" alt="Drink">
+            <h3>DRINK</h3>
+        </div>
+
+    </div>
+
+</section>
+<section class="testimonials" id="reviews">
+
+    <h2>WHAT OUR<br>CUSTOMERS SAY</h2>
+
+    <img src="" alt="Customer enjoying food" class="customer-img" id="image">
+
+    <p class="review" id="reviewText">
+
+    </p>
+
+    <h4 id="customerName"></h4>
+
+    <div class="review-buttons">
+        <button id="prevBtn"><i class="fas fa-arrow-left"></i></button>
+        <button id="nextBtn"><i class="fas fa-arrow-right"></i></button>
+    </div>
+
+</section>
+<section class="reservation" id="reservation">
+
+    <h2>COME ENJOY WITH US</h2>
+
+    <p>
+        Come enjoy juicy handcrafted burgers made with premium ingredients,
+        served hot and fresh in a comfortable space.
+    </p>
+
+    <form id="bookingForm">
+
+        <div class="form-container">
+
+            <input type="text" placeholder="FULL NAME:" required>
+
+            <input type="email" placeholder="EMAIL ADDRESS:" required>
+
+            <input type="tel" placeholder="PHONE NUMBER:" required>
+
+            <select required>
+                <option value="">GUEST:</option>
+                <option>1 Guest</option>
+                <option>2 Guests</option>
+                <option>3 Guests</option>
+                <option>4 Guests</option>
+                <option>5 Guests</option>
+            </select>
+
+            <input type="date" required>
+
+            <input type="time" required>
+
+            <button type="submit">GET YOUR BURGER</button>
+
+        </div>
+
+    </form>
+
+</section>
+
+<footer id="contact">
+
+    <div class="footer-logo">ROYAL TASTE</div>
+     <p>
+        Serving freshly grilled, handcrafted burgers made with premium
+        ingredients and bold flavors. Your go-to spot for juicy burgers,
+        crispy fries, and great vibes every day.
+    </p>
+
+    <div class="footer-container">
+
+        <div>
+            <h3>QUICK LINK</h3>
+            <a href="#home">Home</a>
+            <a href="#reservation">Book Your Spot</a>
+            <a href="#about">About Us</a>
+            <a href="#menu">Signature Burgers</a>
+            <a href="#reviews">Reviews</a>
+        </div>
+
+        <div>
+            <h3>FOLLOW US</h3>
+            <a href="#">Instagram</a>
+            <a href="#">Facebook</a>
+            <a href="#">TikTok</a>
+        </div>
+
+        <div>
+            <h3>CONTACT US</h3>
+            <p>Egypt, Cairo</p>
+            <p>+20 123 456 7890</p>
+            <p>hello@royaltaste.com</p>
+        </div>
+
+        <div>
+            <h3>OPENING HOURS</h3>
+            <p>Monday - Friday</p>
+            <p>10:00 AM - 10:00 PM</p>
+            <p>Saturday - Sunday</p>
+            <p>11:00 AM - 11:00 PM</p>
+        </div>
+
+    </div>
+
+    <div class="copyright">
+        © 2026 Royal Taste. All rights reserved.
+    </div>
+
+</footer>
+
+<script src="main.js"></script>
+
+</body>
+</html>
